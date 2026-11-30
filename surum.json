@@ -1,12 +1,12 @@
 {
     "pc":  {
-               "surum":  "0.9.0",
-               "adres":  "https://github.com/crazyerdal/araver-surumler/releases/download/v0.9.0/Araver-Kurulum-0.9.0.zip",
-               "sha256":  "d8d745e0efc2fae67b63a6ac94dc8f53b76a2d021a2f8135858be5905d837b66",
-               "muhur":  "EDM34E+mwB1q1W/n1ZtRkacxJrTND9bDNnaRJJnSQSXvKnuc0rsyLCL1rEGv6PFgt4uIVVYKRGY2CA0rW+lupA=="
+               "surum":  "0.9.1",
+               "adres":  "https://github.com/crazyerdal/araver-surumler/releases/download/v0.9.1/Araver-Kurulum-0.9.1.zip",
+               "sha256":  "e0880dc54fd1817d25004183443b4cea482ab72e3549f72276c0e234c8ed59e0",
+               "muhur":  "+ykTCpacw/Aycku7yuAHZP0feSU6Rf846dJXvPtQ1/12ALooTMkiRZTSzOkwP3LkoEhe7K1iSzqyNAErp69IkQ=="
            },
     "telefon":  {
-                    "surum":  "0.9.0",
-                    "adres":  "https://github.com/crazyerdal/araver-surumler/releases/download/v0.9.0/Araver-0.9.0.apk"
+                    "surum":  "0.9.1",
+                    "adres":  "https://github.com/crazyerdal/araver-surumler/releases/download/v0.9.1/Araver-0.9.1.apk"
                 }
 }
