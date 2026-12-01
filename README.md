@@ -4,4 +4,4 @@ Bu depoda sadece Araver'in kurulum dosyaları vardır (bilgisayar paketi ve tele
 Kaynak kod burada değildir. `surum.json` son sürümü ve bilgisayar paketinin mührünü taşır;
 Araver mührü tutmayan paketi kurmaz.
 
-Son sürüm: **0.9.2**
+Son sürüm: **0.9.3**
