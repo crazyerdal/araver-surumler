@@ -1,16 +1,16 @@
 {
     "pc":  {
-               "surum":  "0.9.3",
-               "adres":  "https://github.com/crazyerdal/araver-surumler/releases/download/v0.9.3/Araver-Kurulum-0.9.3.zip",
-               "sha256":  "7b5093b043f5b626192a2466d43982f1d975b3f70d05f18115c8697dad34de10",
-               "muhur":  "U5Ttt7EQVjuYES30b1tgFcFQH8IGCxctlhzeX/JGKd0yYYm/IUc7Wc6c2ox0Uq23CDgyiG35l+vnIz+ZI79q/Q=="
+               "surum":  "0.9.4",
+               "adres":  "https://github.com/crazyerdal/araver-surumler/releases/download/v0.9.4/Araver-Kurulum-0.9.4.zip",
+               "sha256":  "0e96ff8854d0924cb1a8f941f6cedc541c4b68b7874be0184102111efcd628c2",
+               "muhur":  "3Jut4O8D4yBt9dQOL67+X5xk3MemWU9o3dyWYVwoSpkEzEmkXd6qTD3/cnIVUF0lvt1/Dgwz0q5VDBDaxF+n1g=="
            },
     "telefon":  {
-                    "surum":  "0.9.3",
-                    "adres":  "https://github.com/crazyerdal/araver-surumler/releases/download/v0.9.3/Araver-0.9.3.apk"
+                    "surum":  "0.9.4",
+                    "adres":  "https://github.com/crazyerdal/araver-surumler/releases/download/v0.9.4/Araver-0.9.4.apk"
                 },
     "cocuk":  {
-                  "surum":  "0.9.3",
-                  "adres":  "https://github.com/crazyerdal/araver-surumler/releases/download/v0.9.3/Araver-Cocuk-0.9.3.apk"
+                  "surum":  "0.9.4",
+                  "adres":  "https://github.com/crazyerdal/araver-surumler/releases/download/v0.9.4/Araver-Cocuk-0.9.4.apk"
               }
 }
